@@ -105,3 +105,4 @@
 |[维基文库](websites/整理平台/维基文库.md) [🔗](https://zh.wikisource.org/) |维基文库（Wikisource）是一个由维基媒体基金会运营、旨在保存并提供自由内容的数字化源文本（如古籍、法律条文、历史文献等）的在线图书馆。 | CC BY-SA 4.0| MediaWiki API | 文本|
 |[维基共享资源](websites/整理平台/维基共享资源.md) [🔗](https://commons.wikimedia.org/) |维基共享资源（Wikimedia Commons）是由维基媒体基金会运营的自由媒体文件库，收录超过1亿个自由许可的图片、音频和视频资源，包含大量来自各大图书馆和博物馆的数字化古籍影像。 | CC BY-SA / 公有领域 | Wikimedia API | 影像|
 |[Internet Archive](websites/整理平台/Internet Archive.md) [🔗](https://archive.org/) |互联网档案馆（Internet Archive）是一个非营利数字图书馆，致力于大规模图书数字化扫描工作，已收录数百万册图书的扫描影像，是获取古籍扫描件的重要来源。 | 公有领域 / 各资源各异 | IIIF / bookget | 影像|
+|[一孔录](websites/整理平台/一孔录.md) [🔗](https://yikonglu.com/)|一孔录逐章整理《论语》《孟子》《道德经》《三字经》《大学》《中庸》《周易》的原文、白话与注家引文，每条注家引文标出底本卷、叶与扫描页码，并配原页图对照核对。 | [CC BY 4.0（原文与原页图为公版）](https://yikonglu.com/kaifang.html) | Zenodo / Hugging Face（JSON、CSV） | 文本 + 影像|
